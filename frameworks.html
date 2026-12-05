@@ -7,7 +7,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Frameworks &amp; tools – Felix Diego Langer</title>
-<meta name="description" content="The Fiscal Infrastructure Ladder, the Concentric Value Model, TAVE, Core Integrity, the Governance Observability Ladder and FlightCompass: what each framework asks, what the evidence shows, and tools to run in the browser.">
+<meta name="description" content="The Fiscal Infrastructure Ladder, the Concentric Value Model, the Asymmetric Evaluation Matrix, the 10x Matrix, the Take-Private Framework, TAVE, Core Integrity, the Governance Observability Ladder and FlightCompass: what each framework asks, what the evidence shows, and tools to run in the browser.">
 <link rel="canonical" href="{{ base }}/frameworks.html">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#e7e9e3" media="(prefers-color-scheme: light)">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Felix Diego Langer">
 <meta property="og:title" content="Frameworks &amp; tools – Felix Diego Langer">
-<meta property="og:description" content="Six frameworks, from the scale of a country down to a single trip, with the papers and browser tools behind them.">
+<meta property="og:description" content="Nine frameworks, from the scale of a country down to a single trip, with the papers and browser tools behind them.">
 <meta property="og:url" content="{{ base }}/frameworks.html">
 <meta property="og:image" content="{{ base }}/assets/img/og.png">
 <meta property="og:image:width" content="1200">
@@ -69,6 +69,48 @@
       </ul>
     </div>
     {% include image.html name="concentric-value-model" alt="The Concentric Value Model: six concentric layers from macroeconomic trends at the edge to the organizational core at the center, with their ten dimensions and proposed weights: macroeconomic trends 10%, option market dynamics 5%, financial architecture 20%, corporate positioning 25%, governance structure 25% and organizational core 15%." class="figure figure-wide section-wide" zoom=true caption="The Concentric Value Model: six layers, ten dimensions and their proposed weights. Select the figure to open it at full size." %}
+  </article>
+
+  <article class="section framework wrap" id="aem" aria-labelledby="aem-h">
+    <h2 class="section-head" id="aem-h">Asymmetric Evaluation Matrix<span class="aside">Small-cap risk</span></h2>
+    <div class="section-body">
+      <p class="fw-question">Can extreme gains and losses in small-cap stocks be predicted from public data?</p>
+      <p>The matrix began as a checklist for small-cap stocks with a protected downside and a large potential gain. The paper tests it, pre-registered, on 58,652 quarterly start windows for 3,906 US companies worth US$100 million to US$2 billion, from 2013 to 2023, priced from SEC filings with delisting returns. Extreme gains are rare: 8.8% of windows reached three times the entry price within three years, and 1.2% reached ten times within five, about 1.8% on daily prices. The median five-year multiple was 1.05, or 0.91 in real terms.</p>
+      <p>What the data hold is a risk axis rather than an edge. The traits linked to the largest gains, such as a low share price, a deep fall, high volatility and weak profitability, were also linked to the largest losses, so the matrix reads them as a range of outcomes, not as signs of a winner. Positive free cash flow is the defense that held every time: it roughly halved the share of windows that ended below half their entry value, and it held on later start dates used for confirmation. No rule built on public data found the asymmetry itself.</p>
+      <ul class="actions">
+        <li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7748558">Read the paper</a></li>
+        <li><a href="https://github.com/FelixDLanger/aem-research">Code and pre-registration</a></li>
+      </ul>
+    </div>
+    {% include image.html name="aem" alt="The Asymmetric Evaluation Matrix for US small-cap stocks: variance markers that raise the odds of both a threefold gain and a large loss, calming markers that narrow both tails, the defense that lowered large losses every time (positive free cash flow first), the pre-registered tests with their verdicts, and the profiles to avoid." class="figure figure-wide section-wide" zoom=true caption="The Asymmetric Evaluation Matrix: the risk axis, the defense, the pre-registered tests and the profiles to avoid. Select the figure to open it at full size." %}
+  </article>
+
+  <article class="section framework wrap" id="10x-matrix" aria-labelledby="tenx-h">
+    <h2 class="section-head" id="tenx-h">10x Matrix<span class="aside">Small-cap gains</span></h2>
+    <div class="section-body">
+      <p class="fw-question">Which parts of the case for a tenfold gain can the data test?</p>
+      <p>The 10x Matrix scores a small-cap stock’s potential for a tenfold gain on eight weighted criteria and four gates. The same study sorts each criterion by its evidence: measured and kept, measured and revised, or judgment that can only be scored when the bet resolves. A threefold gain within three years proved about as frequent as a 3.98-fold gain within five, not the 6.24-fold gain the matrix had assumed, and none of the original evidence signals raised the odds of a tenfold gain beyond noise.</p>
+      <p>A fall from the three-year high raised the odds of doubling within two years on start dates priced after the analysis was locked, but it raised the odds of a large loss as well. The evidence supports the floor and business quality as defense and calls for recalibrated priors; the case for the upside stays judgment, written down, dated and scored when it resolves. It is a research framework, not advice to buy or sell any security.</p>
+      <ul class="actions">
+        <li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7748558">Read the paper</a></li>
+        <li><a href="https://github.com/FelixDLanger/aem-research">Code and pre-registration</a></li>
+      </ul>
+    </div>
+    {% include image.html name="10x-matrix" alt="The 10x Matrix: eight weighted criteria sorted into measured and kept, measured and revised, and judgment scored when it resolves; the gates; the base rates the offense starts from; the pre-registered tests of the offense with their verdicts; and the proposed rules for the next version." class="figure figure-wide section-wide" zoom=true caption="The 10x Matrix: eight criteria sorted by evidence, the base rates, the pre-registered tests and the rules that follow. Select the figure to open it at full size." %}
+  </article>
+
+  <article class="section framework wrap" id="take-private" aria-labelledby="tp-h">
+    <h2 class="section-head" id="tp-h">Take-Private Framework<span class="aside">Buyouts</span></h2>
+    <div class="section-body">
+      <p class="fw-question">What do buyout sponsors pay to take a public company private?</p>
+      <p>The framework follows 685 completed US take-privates announced from 2012 to 2026, built from SEC filings. Sponsors pick cash flow rather than cheapness or a fallen price. They paid a median 19% above the public small-cap EBITDA multiple on the same dates, the one pre-registered result that holds, but no premium on revenue, because their targets earn lower margins. The premium widened after 2021 because public multiples fell, not because sponsors paid more.</p>
+      <p>For the public holder a buyout is a floor and a ceiling. The median offer was 29% over the last price, yet below the three-year high in two deals of three, and five-year windows that ended in a take-private finished at a median 1.19 times their entry value against 1.03 for the rest, with fewer large gains. Few companies come back to the public market: only 13 sales to listed buyers or relistings could be confirmed in filings, and the paper withdraws every result built on an exit measure that failed its reading check.</p>
+      <ul class="actions">
+        <li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7718738">Read the paper</a></li>
+        <li><a href="https://github.com/FelixDLanger/aem-research">Code and pre-registration</a></li>
+      </ul>
+    </div>
+    {% include image.html name="take-private" alt="The Take-Private Framework: whom sponsors pick, what they pay, what the public holder gets and how sponsors get out, next to the three pre-registered tests with their verdicts, and what the findings add to the Asymmetric Evaluation Matrix and the 10x Matrix." class="figure figure-wide section-wide" zoom=true caption="The Take-Private Framework: the path of a take-private, the pre-registered tests and what they add to the other frameworks. Select the figure to open it at full size." %}
   </article>
 
   <article class="section framework wrap" id="tave" aria-labelledby="tave-h">

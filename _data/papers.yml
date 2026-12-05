@@ -6,6 +6,26 @@
 #   - posted is the SSRN posting date as YYYY-MM-DD; the site shows the month and year. Leave pages empty if you don't want to show it.
 #   - anchor is the section on frameworks.html the home-page question links to.
 
+- key: extreme-returns
+  title: "Extreme Gains and Extreme Losses Share the Same Predictors – Pre-Registered Evidence from US Small-Cap Stocks"
+  ssrn: 7748558
+  posted: 2026-11-21   # date of the final version, as the paper's own date line; check the "Posted" date on SSRN
+  pages: 41
+  framework: Asymmetric Evaluation Matrix
+  anchor: aem
+  question: "Can extreme gains and losses in small-cap stocks be predicted from public data?"
+  summary: "Measures how often US small-cap stocks deliver extreme gains or losses, and whether either can be predicted from public data, on a pre-registered, survivorship-free panel of 58,652 quarterly start windows for 3,906 companies from 2013 to 2023. Tenfold gains are rare, and none of a practitioner checklist’s signals raised their odds; positive free cash flow shifted the whole distribution of outcomes instead. The traits linked to the largest gains were also linked to the largest losses: the left tail is partly predictable, the right tail is not."
+
+- key: take-privates
+  title: "What Sponsors Pay – Entry Premiums, Target Selection and the Public Holder in US Take-Privates, 2012–2026"
+  ssrn: 7718738
+  posted: 2026-11-20
+  pages: 20
+  framework: Take-Private Framework
+  anchor: take-private
+  question: "What do buyout sponsors pay to take a public company private?"
+  summary: "Studies 685 completed US take-privates announced from 2012 to 2026, pre-registered and built from SEC filings. Sponsors paid a median 19% above the public small-cap EBITDA multiple but no premium on revenue, because their targets earn lower margins, and the premium widened after 2021 as public multiples fell. For public holders a buyout sets a floor and a ceiling: the median offer was 29% over the last price, yet below the three-year high in two deals of three."
+
 - key: eagi
   title: "What Public Disclosure Cannot Measure: Enterprise-Architecture Governance, the Failure of a Voluntary-Text Instrument, and a Mandatory-Disclosure Alternative"
   ssrn: 7654858

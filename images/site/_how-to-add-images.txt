@@ -5,11 +5,13 @@ If a file is missing, the page simply shows the text without an image.
   portrait                      About page, next to the title (portrait format looks best)
   fiscal-infrastructure-ladder  Frameworks & tools page
   concentric-value-model        Frameworks & tools page
+  aem                           Frameworks & tools page (the Asymmetric Evaluation Matrix)
+  10x-matrix                    Frameworks & tools page
+  take-private                  Frameworks & tools page (the Take-Private Framework)
   tave                          Frameworks & tools page
   core-integrity                Frameworks & tools page (now: the CIAOF decision matrix)
   eagi                          Frameworks & tools page (now: the Governance Observability Ladder)
   flightcompass                 Frameworks & tools page (a screenshot of the tool works well)
-  meditation                    About page
 
 Example: concentric-value-model.png
 
