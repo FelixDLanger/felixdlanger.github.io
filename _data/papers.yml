@@ -46,7 +46,7 @@
   framework: Tokenized Asset Valuation Engine
   anchor: tave
   question: "What does tokenizing an asset do to its cost of capital?"
-  summary: "Models how tokenizing enterprise assets changes a firm’s cost of capital through five channels, liquidity among them, and tests the framework with an event study of tokenization announcements and practitioner evidence."
+  summary: "Models how tokenizing enterprise assets changes a firm’s cost of capital through five channels, liquidity among them, and adds practitioner evidence. The event study is under review."
   tool: https://felixdlanger.github.io/tave-event-study/
   tool_name: TAVE
 
