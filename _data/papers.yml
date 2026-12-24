@@ -9,8 +9,8 @@
 - key: extreme-returns
   title: "Extreme Gains and Extreme Losses Share the Same Predictors – Pre-Registered Evidence from US Small-Cap Stocks"
   ssrn: 7748558
-  posted: 2026-11-21   # date of the final version, as the paper's own date line; check the "Posted" date on SSRN
-  pages: 41
+  posted: 2026-12-04
+  pages: 35
   framework: Asymmetric Evaluation Matrix
   anchor: aem
   question: "Can extreme gains and losses in small-cap stocks be predicted from public data?"
@@ -20,7 +20,7 @@
   title: "What Sponsors Pay – Entry Premiums, Target Selection and the Public Holder in US Take-Privates, 2012–2026"
   ssrn: 7718738
   posted: 2026-11-20
-  pages: 20
+  pages: 17
   framework: Take-Private Framework
   anchor: take-private
   question: "What do buyout sponsors pay to take a public company private?"
@@ -29,7 +29,7 @@
 - key: eagi
   title: "What Public Disclosure Cannot Measure: Enterprise-Architecture Governance, the Failure of a Voluntary-Text Instrument, and a Mandatory-Disclosure Alternative"
   ssrn: 7654858
-  posted: 2026-10-23
+  posted: 2026-10-22
   pages: 40
   framework: Governance Observability Ladder
   anchor: eagi
@@ -70,7 +70,7 @@
   framework: Concentric Value Model
   anchor: concentric-value-model
   question: "Which companies are worth owning when most of their value is intangible?"
-  summary: "Adapts Graham-style value investing to intangible-heavy, derivatives-influenced markets with a six-layer, ten-dimension model, tested on 200 large caps from 2016 to 2025. It works best as a sector-quality classifier rather than as a stand-alone stock-selection signal."
+  summary: "Adapts Graham-style value investing to intangible-heavy, derivatives-influenced markets with a six-layer, ten-dimension model, tested on 200 large caps from 2016 to 2025, mostly with US data. The test found no statistically reliable link between the score and later returns, for sectors or for single stocks. The model structures a judgment about quality; it does not forecast returns."
   tool: https://felixdlanger.github.io/Concentric_Value_Model/
   tool_name: Concentric Value Model
 
