@@ -231,6 +231,25 @@ a:hover { text-decoration-thickness: 2px; }
 .questions .q-meta { display: block; margin-top: .4rem; font-size: .9375rem; color: var(--ink-2); }
 .questions a:hover .q { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; text-decoration-color: var(--accent); }
 
+/* one picture per framework, linking to its detailed version; an odd count puts the first across both columns */
+.answers { list-style: none; display: grid; gap: 1rem; }
+.answers .figure { margin: 0; }
+.answers .figure img { max-width: 100%; aspect-ratio: 8 / 5; background: #fff; }
+@media (max-width: 39.99em) {
+  .answers { margin-inline: calc(-1 * var(--gutter)); }
+  .answers .figure img { border-inline: 0; }
+}
+@media (min-width: 40em) {
+  .answers { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+  .answers > :first-child:nth-last-child(odd) { grid-column: 1 / -1; }
+}
+/* with a margin column: the pairs use the whole width; with an odd count the heading stands beside the first picture */
+@media (min-width: 52em) {
+  .section > .answers { grid-column: 1 / -1; }
+  .answers > :first-child:nth-last-child(odd) { margin-inline-start: calc(var(--head-col) + 2.5rem); }
+  .section:has(> .answers > :first-child:nth-last-child(odd)) > :is(.section-head, .answers) { grid-row: 1; align-self: start; }
+}
+
 .index { margin: 0; border-top: 1px solid var(--rule); }
 .index-row { display: grid; gap: .125rem 2rem; padding-block: .875rem; border-bottom: 1px solid var(--rule); }
 .index-row dt a { font-weight: 600; color: var(--ink); text-decoration: none; }

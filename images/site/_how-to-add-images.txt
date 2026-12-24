@@ -13,6 +13,10 @@ If a file is missing, the page simply shows the text without an image.
   eagi                          Frameworks & tools page (now: the Governance Observability Ladder)
   flightcompass                 Frameworks & tools page (a screenshot of the tool works well)
 
+The simple versions on the home page, 2000 x 1250 pixels each:
+
+  fiscal-infrastructure-ladder-simple, aem-simple, take-private-simple, core-integrity-simple, eagi-simple
+
 Example: concentric-value-model.png
 
 This file itself is ignored by the website because its name starts with an underscore.
