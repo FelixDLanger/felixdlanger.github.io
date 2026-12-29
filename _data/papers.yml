@@ -42,11 +42,11 @@
   title: "Tokenization and the Cost of Capital: A Five-Channel Valuation Framework with Event-Study and Practitioner Evidence"
   ssrn: 7463278
   posted: 2026-09-17
-  pages: 41
+  pages: 61
   framework: Tokenized Asset Valuation Engine
   anchor: tave
   question: "What does tokenizing an asset do to its cost of capital?"
-  summary: "Models how tokenizing enterprise assets changes a firm’s cost of capital through five channels, liquidity among them, and adds practitioner evidence. The event study is under review."
+  summary: "Models how tokenizing enterprise assets changes a firm’s cost of capital through five channels and sets each against the evidence. Tokenized bonds trade at narrower spreads than conventional ones, but after 262 announcements by 91 listed firms neither the share price nor the liquidity of the share changes measurably; a typical program is only one thousandth of the firm’s market value. Replaces the event study of the first version, whose sample was wrong, and corrects figures of its survey."
   tool: https://felixdlanger.github.io/tave-event-study/
   tool_name: TAVE
 
