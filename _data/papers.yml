@@ -4,7 +4,8 @@
 #   - Keep the two-space indentation and the dash in front of "key".
 #   - Put text in "double quotes" (titles contain colons, which YAML would otherwise misread).
 #   - posted is the SSRN posting date as YYYY-MM-DD; the site shows the month and year. Leave pages empty if you don't want to show it.
-#   - anchor is the section on frameworks.html the home-page question links to.
+#   - anchor is the section on frameworks.html the home-page question links to. The picture under the paper has the same name.
+#   - figure names another picture from images/site for the paper, when it should not be that one.
 
 - key: extreme-returns
   title: "Extreme Gains and Extreme Losses Share the Same Predictors – Pre-Registered Evidence from US Small-Cap Stocks"
@@ -45,6 +46,7 @@
   pages: 61
   framework: Tokenized Asset Valuation Engine
   anchor: tave
+  figure: tave-model
   question: "What does tokenizing an asset do to its cost of capital?"
   summary: "Models how tokenizing enterprise assets changes a firm’s cost of capital through five channels and sets each against the evidence. Tokenized bonds trade at narrower spreads than conventional ones, but after 262 announcements by 91 listed firms neither the share price nor the liquidity of the share changes measurably; a typical program is only one thousandth of the firm’s market value. Replaces the event study of the first version, whose sample was wrong, and corrects figures of its survey."
   tool: https://felixdlanger.github.io/tave-event-study/
