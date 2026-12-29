@@ -15,7 +15,7 @@ Every change you commit here goes live by itself in a minute or two. The **Actio
 | `legal.html` | Legal notice, linked from every footer: no advice, research status, dates, the guide, links, liability, copyright and privacy |
 | `_data/papers.yml` | Your working papers, used on Home and Research |
 | `images/gallery/` | Photographs for Beyond work. They appear automatically |
-| `images/site/` | Named images: portrait and framework diagrams. The note in that folder lists the names |
+| `images/site/` | Named images: portrait, framework diagrams and previews of the tools. The note in that folder lists the names |
 | `assets/js/visited.js` | Your countries for the map |
 | `assets/map/visa-de.json` | Visa rules for German passport holders, shown in the map's visa view |
 | `asia-pacific/` | Your travel guide, Asia-Pacific, Annotated, at `/asia-pacific/`. Its card on Beyond work appears only while this folder exists |

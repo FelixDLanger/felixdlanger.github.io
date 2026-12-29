@@ -293,6 +293,10 @@ a:hover { text-decoration-thickness: 2px; }
 .paper-figure .figure-link { max-width: min(30rem, 100%); }
 .paper-figure img { max-width: 100%; background: #fff; }
 .figure-link { display: block; }
+/* a preview of each browser tool, linking to the tool */
+.tool-preview .figure-link { max-width: var(--measure); border-radius: .75rem; }
+.tool-preview img { aspect-ratio: 8 / 5; border-radius: .75rem; }
+.section-body:has(> .tool-preview) + .figure-wide { margin-top: 1.25rem; }
 .figure-link:hover img { opacity: .9; }
 .figure-link:focus-visible { outline-offset: 4px; }
 

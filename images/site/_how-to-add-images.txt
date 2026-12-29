@@ -8,14 +8,18 @@ If a file is missing, the page simply shows the text without an image.
   aem                           Frameworks & tools page (the Asymmetric Evaluation Matrix)
   10x-matrix                    Frameworks & tools page
   take-private                  Frameworks & tools page (the Take-Private Framework)
-  tave                          Frameworks & tools page
+  tave-model                    Frameworks & tools page and, under the paper, Research page (the model)
+  tave                          Frameworks & tools page (the evidence map)
   core-integrity                Frameworks & tools page (now: the CIAOF decision matrix)
   eagi                          Frameworks & tools page (now: the Governance Observability Ladder)
-  flightcompass                 Frameworks & tools page (a screenshot of the tool works well)
+
+The previews of the tools on the Frameworks & tools page, 1600 x 1000 pixels each. Each one links to its tool:
+
+  concentric-value-model-tool, tave-tool, core-integrity-tool, eagi-tool, flightcompass
 
 The simple versions on the home page, 2000 x 1250 pixels each:
 
-  fiscal-infrastructure-ladder-simple, aem-simple, 10x-matrix-simple, take-private-simple, tave-simple, core-integrity-simple, eagi-simple
+  fiscal-infrastructure-ladder-simple, concentric-value-model-simple, aem-simple, 10x-matrix-simple, take-private-simple, tave-simple, core-integrity-simple, eagi-simple
 
 Example: concentric-value-model.png
 
